@@ -1,0 +1,13 @@
+output/
+logs/
+*.bam
+*.bai
+*.bcf
+*.vcf
+*.vcf.gz
+*.tbi
+*.csi
+*.rds
+*.RData
+.Rhistory
+Rplots.pdf
