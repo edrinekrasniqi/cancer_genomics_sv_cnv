@@ -11,3 +11,4 @@ logs/
 *.RData
 .Rhistory
 Rplots.pdf
+resources/gencode*
